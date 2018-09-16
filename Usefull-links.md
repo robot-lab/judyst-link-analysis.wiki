@@ -1,0 +1,29 @@
+# Полезные ссылки
+
+
+
+## **Документы учебной практики**
+
+1. [Севрюков С.Ю. - НИР](http://www.sevryukov.su/home/ucebnaa-praktika)
+
+## **ТЗ, документы от заказчика**
+
+1. [Анализ текстов судебных решений](https://docs.google.com/document/d/1pGYXE2ZL1bWQkh8qPjixuwCpY5D_S_duuqy1457aZQ8/edit#heading=h.vczzgdmmerk3)
+
+
+
+## **Онлайн - сервисы**
+
+
+
+## **Теория анализа данных\анализа текстов\etc**
+
+
+## **Информация о инструментах\библиотекахх\etc**
+
+
+## **Python**
+
+1.[Sololearn Python Course](https://www.sololearn.com/Course/Python/)
+
+## **Другое**
