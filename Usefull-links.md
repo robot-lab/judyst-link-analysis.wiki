@@ -31,7 +31,7 @@
 
 
 ## **Теория анализа данных\анализа текстов\etc**
-   * [Курс молодого бойца от наших коллег из другой группы.](https://github.com/Rexarrior/ALT)
+   * [Курс молодого бойца от наших коллег из другой группы.](https://docs.google.com/document/d/1KZJOBYGu6T1qMXPV_oeN803qvGaaFFLFHoIUCRiei4A/edit#heading=h.28hkf5xiog74)
 
 
 ## **Информация о инструментах\библиотекахх\etc**
