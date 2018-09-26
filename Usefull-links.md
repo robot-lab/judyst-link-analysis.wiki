@@ -38,6 +38,7 @@
 
 ## **Python**
 
-1.[Sololearn Python Course](https://www.sololearn.com/Course/Python/)
+   * [Sololearn Python Course](https://www.sololearn.com/Course/Python/)
+   * [Лутц М. Изучаем Python (4-е издание) — 2011](https://yadi.sk/i/wyMrwdYzv7Yomw)
 
 ## **Другое**
