@@ -35,6 +35,7 @@
 
 
 ## **Информация о инструментах\библиотекахх\etc**
+   * [Графы в python. Networkx](https://networkx.github.io/documentation/stable/tutorial.html)
 
 
 ## **Python**
