@@ -42,5 +42,6 @@
 
    * [Sololearn Python Course](https://www.sololearn.com/Course/Python/)
    * [Лутц М. Изучаем Python (4-е издание) — 2011](https://yadi.sk/i/wyMrwdYzv7Yomw)
+   * [Цикл из четырех подробных и интересных статей про коллекции в Python](https://habr.com/post/320288/)
 
 ## **Другое**
