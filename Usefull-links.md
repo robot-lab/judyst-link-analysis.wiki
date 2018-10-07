@@ -44,4 +44,8 @@
    * [Лутц М. Изучаем Python (4-е издание) — 2011](https://yadi.sk/i/wyMrwdYzv7Yomw)
    * [Цикл из четырех подробных и интересных статей про коллекции в Python](https://habrahabr.ru/post/319164/)
 
+## Документация по библиотекам
+   * [pymorphy2](https://pymorphy2.readthedocs.io/en/latest/user/guide.html)
+   * [yargy](https://yargy.readthedocs.io/ru/latest/)
+
 ## **Другое**
