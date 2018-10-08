@@ -36,16 +36,15 @@
 
 ## **Информация о инструментах\библиотекахх\etc**
    * [Графы в python. Networkx](https://networkx.github.io/documentation/stable/tutorial.html)
-
+   * [pymorphy2](https://pymorphy2.readthedocs.io/en/latest/user/guide.html)
+   * [yargy](https://yargy.readthedocs.io/ru/latest/)
 
 ## **Python**
 
    * [Sololearn Python Course](https://www.sololearn.com/Course/Python/)
    * [Лутц М. Изучаем Python (4-е издание) — 2011](https://yadi.sk/i/wyMrwdYzv7Yomw)
    * [Цикл из четырех подробных и интересных статей про коллекции в Python](https://habrahabr.ru/post/319164/)
+   * [Руководство по написанию кода в соответствии с PEP 8](https://pythonworld.ru/osnovy/pep-8-rukovodstvo-po-napisaniyu-koda-na-python.html)
 
-## Документация по библиотекам
-   * [pymorphy2](https://pymorphy2.readthedocs.io/en/latest/user/guide.html)
-   * [yargy](https://yargy.readthedocs.io/ru/latest/)
 
 ## **Другое**
