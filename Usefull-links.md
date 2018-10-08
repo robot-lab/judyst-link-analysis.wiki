@@ -38,7 +38,7 @@
    * [Графы в python. Networkx](https://networkx.github.io/documentation/stable/tutorial.html)
    * [pymorphy2](https://pymorphy2.readthedocs.io/en/latest/user/guide.html)
    * [yargy](https://yargy.readthedocs.io/ru/latest/)
-
+   * [Trevis CI getting started](https://docs.travis-ci.com/user/getting-started/)
 ## **Python**
 
    * [Sololearn Python Course](https://www.sololearn.com/Course/Python/)
