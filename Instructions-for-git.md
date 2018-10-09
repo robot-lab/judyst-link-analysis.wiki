@@ -8,7 +8,7 @@
 
    * Способ 2: создать папку для репозитория, перейти в нее, открыть консоль git. 
        Ввести `git init`
-       `git remore add origin https://github.com/Rexarrior/ALT`
+       `git remote add origin https://github.com/Rexarrior/ALT`
        `git fetch origin`
        Можно работать дальше
 
