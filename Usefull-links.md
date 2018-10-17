@@ -29,6 +29,7 @@
 ## **Онлайн - сервисы**
    1. [Просмотр json](http://jsonviewer.stack.hu)
    2. [Тестирование regex онлайн](https://regex101.com)
+   3. [Тестирование regex онлайн. В отличие от предыдущего работает с кириллицей](http://regexstorm.net/tester)
 
 ## **Теория анализа данных\анализа текстов\etc**
    * [Курс молодого бойца от наших коллег из другой группы.](https://docs.google.com/document/d/1KZJOBYGu6T1qMXPV_oeN803qvGaaFFLFHoIUCRiei4A/edit#heading=h.28hkf5xiog74)
