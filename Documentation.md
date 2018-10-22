@@ -1,5 +1,5 @@
 # api_module.py
-## save_headers(headers, filename)
+## save_headers()
 * Сохранение заголовков постановлений в файл
 
 #### Объявление
@@ -24,7 +24,7 @@
 headers: JSON
 
 
-## load_headers(filename)
+## load_headers()
 * Загрузка сохраненных ранее заголовков
 #### Объявление
 * `def load_headers(filename: str)`
