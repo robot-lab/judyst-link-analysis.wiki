@@ -21,7 +21,7 @@
 2. countOfPage - количество страниц, с которых мы загружаем заголовки, по умолчанию = 3
 
 #### Возвращает
-headers: JSON
+1. headers: JSON
 
 
 ## load_headers()
@@ -33,7 +33,7 @@ headers: JSON
 1. filename - имя файла, из которого загружаем заголовки
 
 #### Возвращает
-JSON объект в формате `{uid:{'date':'date', title:'title', url:'web uri or filename'}}`
+1. JSON объект в формате `{uid:{'date':'date', title:'title', url:'web uri or filename'}}`
 
 
 ## check_files_for_headers()
@@ -60,7 +60,7 @@ JSON объект в формате `{uid:{'date':'date', title:'title', url:'we
 #### Параметры
 1. file_name - имя файла, который содержит граф
 #### Возвращает
-Объект graph в формате `[[nodes], [edges: [from, to]]`
+1. Объект graph в формате `[[nodes], [edges: [from, to]]`
 
 
 ##load_and_visualize()
@@ -80,7 +80,7 @@ JSON объект в формате `{uid:{'date':'date', title:'title', url:'we
 2. firstDate - начало отсчета времени публикации документа
 3. lastDate - конец отсчета времени публикации документа
 #### Возвращает
-Словарь usingHeaders, содержащий данные об удовлетворяющих нам документов
+1. Словарь usingHeaders, содержащий данные об удовлетворяющих нам документов
 
 
 ## process_period()
@@ -133,10 +133,10 @@ JSON объект в формате `{uid:{'date':'date', title:'title', url:'we
 #### Параметры
 1. checkedLinks - словарь подходящих ссылок, ключ: uid документа, значение: словарь из обработанных ссылок
 #### Возвращает
-tuple (vertices = [], edges = [(citing_decision_id, cited_decision_id, weight), (),...])
+1. tuple (vertices = [], edges = [(citing_decision_id, cited_decision_id, weight), (),...])
 
 
-#rough_analysis.py
+# rough_analysis.py
 
 ## get_rude_links()
 * Получение черновых ссылок из файла
@@ -145,7 +145,7 @@ tuple (vertices = [], edges = [(citing_decision_id, cited_decision_id, weight), 
 #### Параметры
 1. pathToTextFile - путь к файлу, в котором ищем ссылки
 #### Возвращает
-roughLinks - список черновых ссылок
+1. roughLinks - список черновых ссылок
 
 ## get_rude_links_for_multiple_docs()
 * Разбиваем необработанные ссылки на отдельные файлы
@@ -154,7 +154,7 @@ roughLinks - список черновых ссылок
 #### Параметры 
 1. headers - заголовки документов
 #### Возвращает
-rudeLinks - словарь черновых ссылок
+1. rudeLinks - словарь черновых ссылок
 
 
 # visualizer.py
