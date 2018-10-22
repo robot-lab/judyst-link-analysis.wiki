@@ -33,7 +33,7 @@ headers: JSON
 1. filename - имя файла, из которого загружаем заголовки
 
 #### Возвращает
-JSON объект в формате {uid:{'date':'date', title:'title', url:'web uri or filename'}}
+JSON объект в формате `{uid:{'date':'date', title:'title', url:'web uri or filename'}}`
 
 
 ## check_files_for_headers()
@@ -162,7 +162,7 @@ rudeLinks - словарь черновых ссылок
 ## visualize_link_graph()
 * Показ графа ссылок
 #### Объявление
-* def visualize_link_graph(graph, nodeSize=int, fontSize=int, pictureSize=(int, int))
+* `def visualize_link_graph(graph, nodeSize=int, fontSize=int, pictureSize=(int, int))`
 #### Параметры
 1. graph - объект граф в формате `[[nodes], [edges: [from, to]]`
 2. nodeSize - размер объекта на картинке графа, по умоланию = 2000
