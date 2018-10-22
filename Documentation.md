@@ -3,7 +3,7 @@
 * Сохранение заголовков постановлений в файл
 
 #### Объявление
-* def save_headers(headers: str, filename: JSON)
+* `def save_headers(headers: str, filename: JSON)`
 
 #### Параметры
 1. filename - имя файла, в который сохраняем заголовки
@@ -13,7 +13,7 @@
 * Загрузка и сохранение заголовков в файл
 
 #### Объявление
-* def collect_headers(HEADERS_FILE_NAME: str, countOfPage: int)
+* `def collect_headers(HEADERS_FILE_NAME: str, countOfPage: int)`
 
 #### Параметры
 1. HEADERS_FILE_NAME - имя файла, в который сохраняем заголовки
@@ -26,7 +26,7 @@ headers: JSON
 ## load_headers(filename)
 * Загрузка сохраненных ранее заголовков
 #### Объявление
-* def load_headers(filename: str)
+* `def load_headers(filename: str)`
 
 #### Параметры
 1. filename - имя файла, из которого загружаем заголовки
@@ -38,7 +38,7 @@ JSON объект в формате {uid:{'date':'date', title:'title', url:'web
 ## check_files_for_headers(headers, folder)
 * Поиск документов по заданным заголовкам и замена в JSON объекте 'url':'web url' на 'url':'filename'
 #### Объявление
-* def check_files_for_headers(headers: JSON, folder: str)
+* `def check_files_for_headers(headers: JSON, folder: str)`
 #### Параметры
 1. headers - заголовки файлов
 2. folder - папка, где сохранены файлы
@@ -46,7 +46,7 @@ JSON объект в формате {uid:{'date':'date', title:'title', url:'web
 ## load_files_for_headers(headers, folder)
 * Загрузка файлов с заданными заголовками
 #### Объявление
-* def load_files_for_headers(headers: JSON, folder: str)
+* `def load_files_for_headers(headers: JSON, folder: str)`
 #### Параметры
 1. headers - заголовки файлов
 2. folder - папка, где сохранены файлы
@@ -55,7 +55,7 @@ JSON объект в формате {uid:{'date':'date', title:'title', url:'web
 ## load_graph(file_name)
 * Загрузка сохраненного графа по заданному имени файла
 #### Объявление
-* def load_graph(file_name: str)
+* `def load_graph(file_name: str)`
 #### Параметры
 1. file_name - имя файла, который содержит граф
 #### Возвращает
@@ -65,7 +65,7 @@ JSON объект в формате {uid:{'date':'date', title:'title', url:'web
 ##load_and_visualize(filename='graph.json')
 * Загрузка графа из файла и визуальное представление его
 #### Объявление
-* def load_and_visualize(filename: str)
+* `def load_and_visualize(filename: str)`
 #### Параметры
 1. filename - имя файла, который содержит граф
 
@@ -73,7 +73,7 @@ JSON объект в формате {uid:{'date':'date', title:'title', url:'web
 ## get_headers_between_dates(headers, firstDate, lastDate)
 * Поиск заголовков в промежутке между заданными датами
 #### Объявление
-* def get_headers_between_dates(headers: JSON, firstDate: str, lastDate: str)
+* `def get_headers_between_dates(headers: JSON, firstDate: str, lastDate: str)`
 #### Параметры
 1. headers - заголовки файлов
 2. firstDate - начало отсчета времени публикации документа
@@ -86,8 +86,8 @@ JSON объект в формате {uid:{'date':'date', title:'title', url:'web
                    showPicture=True, isNeedReloadHeaders=False)
 * Сбор заголовков решений за определенный временной промежуток и презентация визуального графа пользователю
 #### Объявление
-* def process_period(firstDate: str, lastDate: str, graphOutFileName: str,
-                   showPicture: Bool, isNeedReloadHeaders: Bool)
+* `def process_period(firstDate: str, lastDate: str, graphOutFileName: str,
+                   showPicture: Bool, isNeedReloadHeaders: Bool)`
 #### Параметры
 1. firstDate -  начало отсчета времени публикации документа
 2. lastDate - конец отсчета времени публикации документа
@@ -101,10 +101,10 @@ JSON объект в формате {uid:{'date':'date', title:'title', url:'web
                        visualizerParameters=(20, 1, (40, 40)))
 * Начало процесса обработки решений с заданной глубиной рекурсии 
 #### Объявление
-* def start_process_with(uid: str, depth: int, headers=None,
+* `def start_process_with(uid: str, depth: int, headers=None,
                        graphOutFileName: str,
                        isShowPicture: Bool, isNeedReloadHeaders: Bool,
-                       visualizerParameters=(20, 1, (40, 40))):
+                       visualizerParameters=(20, 1, (40, 40))):`
 #### Параметры
 1. uid - заголовок 
 2. depth - глубина рекурсии
