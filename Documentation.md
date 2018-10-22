@@ -3,7 +3,7 @@
 * Сохранение заголовков постановлений в файл
 
 #### Объявление
-* `def save_headers(headers: str, filename: JSON)`
+* `def save_headers(headers: JSON, filename: str)`
 
 #### Параметры
 1. filename - имя файла, в который сохраняем заголовки
@@ -134,3 +134,46 @@ JSON объект в формате {uid:{'date':'date', title:'title', url:'web
 1. checkedLinks - словарь подходящих ссылок, ключ: uid документа, значение: словарь из обработанных ссылок
 #### Возвращает
 tuple (vertices = [], edges = [(citing_decision_id, cited_decision_id, weight), (),...])
+
+
+#rough_analysis.py
+
+## get_rude_links()
+* Получение черновых ссылок из файла
+#### Объявление
+* def get_rude_links(pathToTextFile: str)
+#### Параметры
+1. pathToTextFile - путь к файлу, в котором ищем ссылки
+#### Возвращает
+roughLinks - список черновых ссылок
+
+## get_rude_links_for_multiple_docs()
+* Разбиваем необработанные ссылки на отдельные файлы
+#### Объявление
+* def get_rude_links_for_multiple_docs(headers: JSON)
+#### Параметры 
+1. headers - заголовки документов
+#### Возвращает
+rudeLinks - словарь черновых ссылок
+
+
+# visualizer.py
+
+## visualize_link_graph()
+* Показ графа ссылок
+#### Объявление
+* def visualize_link_graph(graph, nodeSize=int, fontSize=int, pictureSize=(int, int))
+#### Параметры
+1. graph - объект граф в формате `[[nodes], [edges: [from, to]]`
+2. nodeSize - размер объекта на картинке графа, по умоланию = 2000
+3. fontSize - размер шрифта у графа, по умолчанию = 9
+4. pictureSize - кортеж размера картинки графа в дюймах, по умолчанию = (20, 20)
+
+
+## 
+* 
+#### Объявление
+* 
+#### Параметры
+1. 
+#### Возвращает
