@@ -16,7 +16,7 @@
 * `def collect_headers(HEADERS_FILE_NAME: str, countOfPage: int)`
 
 #### Параметры
-1. HEADERS_FILE_NAME - имя файла, в который сохраняем заголовки, по умолчанию `os.path.join(DECISIONS_FOLDER_NAME, 'DecisionHeaders.json')`
+1. HEADERS_FILE_NAME - имя файла, в который сохраняем заголовки, по умолчанию =  `os.path.join(DECISIONS_FOLDER_NAME, 'DecisionHeaders.json')`
 
 2. countOfPage - количество страниц, с которых мы загружаем заголовки, по умолчанию = 3
 
