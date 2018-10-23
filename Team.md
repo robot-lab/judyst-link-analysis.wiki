@@ -1,1 +1,0 @@
-Moved to [team members](https://github.com/robot-lab/judyst-main-web-service/wiki/Team-members)
