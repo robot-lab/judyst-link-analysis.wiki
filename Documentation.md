@@ -1,4 +1,5 @@
 # api_module.py
+
 ## save_headers()
 * Сохранение заголовков постановлений в файл
 
@@ -8,6 +9,8 @@
 #### Параметры
 1. filename - имя файла, в который сохраняем заголовки
 2. headers - заголовки, которые сохраняем
+
+
 
 ## collect_headers()
 * Загрузка и сохранение заголовков в файл
@@ -24,6 +27,7 @@
 1. headers: JSON
 
 
+
 ## load_headers()
 * Загрузка сохраненных ранее заголовков
 #### Объявление
@@ -36,6 +40,7 @@
 1. JSON объект в формате `{uid:{'date':'date', title:'title', url:'web uri or filename'}}`
 
 
+
 ## check_files_for_headers()
 * Поиск документов по заданным заголовкам и замена в JSON объекте 'url':'web url' на 'url':'filename'
 #### Объявление
@@ -44,6 +49,7 @@
 1. headers - заголовки файлов
 2. folder - папка, где сохранены файлы
 
+
 ## load_files_for_headers()
 * Загрузка файлов с заданными заголовками
 #### Объявление
@@ -51,6 +57,7 @@
 #### Параметры
 1. headers - заголовки файлов
 2. folder - папка, где сохранены файлы
+
 
 
 ## load_graph()
@@ -63,12 +70,14 @@
 1. Объект graph в формате `[[nodes], [edges: [from, to]]`
 
 
+
 ##load_and_visualize()
 * Загрузка графа из файла и визуальное представление его
 #### Объявление
 * `def load_and_visualize(filename: str)`
 #### Параметры
 1. filename - имя файла, который содержит граф, по умолчанию = 'graph.json'
+
 
 
 ## get_headers_between_dates()
@@ -81,6 +90,7 @@
 3. lastDate - конец отсчета времени публикации документа
 #### Возвращает
 1. Словарь usingHeaders, содержащий данные об удовлетворяющих нам документов
+
 
 
 ## process_period()
@@ -110,6 +120,7 @@
 5. isShowPicture - значение, показывать ли граф по умолчанию = True
 6. isNeedReloadHeaders - значение, обновлять ли заголовки файлов по умолчанию = False
 7. visualizerParameters - размеры графа в формате: (int, int, (int, int)), по умолчанию =(20, 1, (40, 40))
+***
 
 
 # final_analysis.py
@@ -135,6 +146,7 @@
 #### Возвращает
 1. tuple (vertices = [], edges = [(citing_decision_id, cited_decision_id, weight), (),...])
 
+***
 
 # rough_analysis.py
 
@@ -155,6 +167,8 @@
 1. headers - заголовки документов
 #### Возвращает
 1. rudeLinks - словарь черновых ссылок
+
+***
 
 
 # visualizer.py
