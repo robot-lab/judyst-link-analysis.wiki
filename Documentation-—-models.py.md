@@ -40,8 +40,20 @@
 1. self - представление класса.
 2. header - тип данных заголовка
 #### Возвращает
-1. True, если 
+1. True, если тип данных корректный, либо None, иначе False
+
+## get_filtered_headers
+* Фильтрация словаря заголовков
+#### Объявление
+* `def get_filtered_headers(self, headersDict)`
+#### Параметры
+1. self — представление класса;
+2. headersDict — словарь заголовков.
+#### Возвращает
+1. resultDict - отфильтрованный словарь заголовков
+
 ***
+
 ## class GraphNodesFilter(HeadersFilter)
 *
 ***
