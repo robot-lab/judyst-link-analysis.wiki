@@ -117,4 +117,4 @@
 4. graphOutFileName - имя файла, содержащего граф, по умолчанию = 'graph.json'
 5. isShowPicture - значение, показывать ли граф по умолчанию = True
 6. isNeedReloadHeaders - значение, обновлять ли заголовки файлов по умолчанию = False
-7. visualizerParameters - размеры графа в формате: (int, int, (int, int)), по умолчанию =(20, 1, (40, 40))
+7. visualizerParameters - размеры графа в формате: `(int, int, (int, int))`, по умолчанию =`(20, 1, (40, 40))`
