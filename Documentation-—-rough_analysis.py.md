@@ -10,7 +10,7 @@
 ## get_rude_links_for_multiple_docs()
 * Разбиваем необработанные ссылки на отдельные файлы
 #### Объявление
-* def get_rude_links_for_multiple_docs(headers: JSON)
+* `def get_rude_links_for_multiple_docs(headers: JSON)`
 #### Параметры 
 1. headers - заголовки документов
 #### Возвращает
