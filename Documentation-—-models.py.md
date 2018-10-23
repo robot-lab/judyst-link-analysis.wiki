@@ -1,25 +1,39 @@
 ## class DocumentHeader
-*
+
+* Базовый класс для подклассов `Header` и `DuplicateHeader`.
+
+* Экземпляр хранит данные о документе, например, решение суда.
 
 ***
+
 ## class Header(DocumentHeader)
-*
+
+* Осуществляет хранение данных о документе, идентификатор которого уникален.
 
 ***
+
 ## class DuplicateHeader(DocumentHeader)
-*
+
+* Осуществляет хранение данных о документе, идентификатор которого не является уникальным
+
 ## append()
-* Добавляет заголовок в список заголовков
+
+* Добавить экземпляр заголовка класса, который содержит данные о дублированном документе в `self.header_list`
+
 #### Объявление
-* `def append(self, docType: DataType, title: str, date: str, sourceUrl: str, textLocation: str)`
+
+* `def append(self, docType: str, title: str, releaseDate: datetime.date, sourceUrl: str, textSourceUrl: str)`
+
 #### Параметры
-1. self - представление класса
-2. docType - тип документа
-3. title - название документа
-4. date - дата
-5. sourceUrl - url источника данных
-6. textLocation - место расположения текста, по умолчанию = None
+1. self - представление класса;
+2. docType -  тип документа, который будет добавлен в список;
+3. title - заголовок документа, который будет добавлен в список;
+4. releaseDate - дата документа, который будет добавлен в список;
+5. sourceUrl - URL-адрес текстового документа, который будет добавлен в список;
+6. textLocation - место расположения текста, по умолчанию = None.
+
 ***
+
 ## class Link
 *
 ***
