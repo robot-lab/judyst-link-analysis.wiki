@@ -1,120 +1,135 @@
-## save_headers()
-* Сохранение заголовков постановлений в файл
+## load_and_visualize
+* Загружает сохраненный ранее граф из заданного файла.
 
 #### Объявление
-* `def save_headers(headers: JSON, filename: str)`
+* `def load_and_visualize(pathTograph: String)`
 
 #### Параметры
-1. filename - имя файла, в который сохраняем заголовки
-2. headers - заголовки, которые сохраняем
+1. pathTograph - путь к графу, по умолчанию 
+`PATH_TO_JSON_GRAPH = os.path.join(RESULTS_FOLDER_NAME,JSON_GRAPH_FILENAME)
+RESULTS_FOLDER_NAME = 'Results' 
+JSON_GRAPH_FILENAME = 'graph.json'`
 
 
-
-## collect_headers()
-* Загрузка и сохранение заголовков в файл
+## process_period
+* Выводит решения между заданными датами firstDate и lastDate.
 
 #### Объявление
-* `def collect_headers(HEADERS_FILE_NAME: str, countOfPage: int)`
-
+* `def process_period(
+        firstDateOfDocsForProcessing=None, lastDateOfDocsForProcessing=None,
+        supertypesForProcessing=None,
+        docTypesForProcessing=None,
+        firstDateForNodes=None, lastDateForNodes=None,
+        nodesIndegreeRange=None, nodesOutdegreeRange=None,
+        nodesSupertypes=None, nodesTypes=None,
+        includeIsolatedNodes=True,
+        firstDateFrom=None, lastDateFrom=None, docTypesFrom=None,
+        supertypesFrom=None,
+        firstDateTo=None, lastDateTo=None, docTypesTo=None,
+        supertypesTo=None,
+        weightsRange=None,
+        graphOutputFilePath=PATH_TO_JSON_GRAPH, showPicture=False,
+        takeHeadersFromLocalStorage=False,
+        sendRequestToUpdatingHeadersInBaseFromSite=False,
+        whichSupertypeUpdateFromSite=None)`
 #### Параметры
-1. HEADERS_FILE_NAME - имя файла, в который сохраняем заголовки, по умолчанию =  `os.path.join(DECISIONS_FOLDER_NAME, 'DecisionHeaders.json')`
-
-2. countOfPage - количество страниц, с которых мы загружаем заголовки, по умолчанию = 3
-
+1. firstDateOfDocsForProcessing — 
+2. lastDateOfDocsForProcessing —
+3. supertypesForProcessing —
+4. docTypesForProcessing —
+5. firstDateForNodes —
+6. lastDateForNodes —
+7. nodesIndegreeRange —
+8. nodesOutdegreeRange —
+9. nodesSupertypes — 
+10. nodesTypes —
+11. includeIsolatedNodes —
+12. firstDateFrom —
+13. lastDateFrom —
+14. docTypesFrom —
+15. supertypesFrom —
+16. firstDateTo —
+17. lastDateTo —
+18. docTypesTo —
+19. supertypesTo —
+20. weightsRange —
+21. graphOutputFilePath — по умолчанию PATH_TO_JSON_GRAPH
+22. showPicture — показывать ли граф
+23. takeHeadersFromLocalStorage — брать ли заголовки из локального хранилища
+24. sendRequestToUpdatingHeadersInBaseFromSite — посылать ли запрос на обновление заголовков в базе данных с сайта
+25. whichSupertypeUpdateFromSite —
 #### Возвращает
-1. headers: JSON
+1. jsonLinks - ссылки на решения и, если надо, рисует граф.
 
+## start_process_with
+* Начинаем обрабатывать решения с указанного uid и повторяем это до указанной глубины рекурсии.
 
-
-## load_headers()
-* Загрузка сохраненных ранее заголовков
 #### Объявление
-* `def load_headers(filename: str)`
+* `def start_process_with(
+        decisionID, depth,
+        firstDateForNodes=None, lastDateForNodes=None,
+        nodesIndegreeRange=None, nodesOutdegreeRange=None,
+        nodesSupertypes=None, nodesTypes=None,
+        includeIsolatedNodes=True,
+        firstDateFrom=None, lastDateFrom=None, docTypesFrom=None,
+        supertypesFrom=None,
+        firstDateTo=None, lastDateTo=None, docTypesTo=None,
+        supertypesTo=None,
+        weightsRange=None,
+        graphOutputFilePath=PATH_TO_JSON_GRAPH, showPicture=False,
+        takeHeadersFromLocalStorage=False,
+        sendRequestToUpdatingHeadersInBaseFromSite=False,
+        whichSupertypeUpdateFromSite=None,
+        visualizerParameters=(20, 1, (40, 40)))`
 
 #### Параметры
-1. filename - имя файла, из которого загружаем заголовки
+1. decisionID — 
+2. depth —
+3. firstDateForNodes —
+4. lastDateForNodes —
+5. nodesIndegreeRange —
+6. nodesOutdegreeRange —
+7. nodesSupertypes —
+8. nodesTypes —
+9. includeIsolatedNodes —
+10. firstDateFrom —
+11. lastDateFrom —
+12. docTypesFrom —
+13. supertypesFrom —
+14. firstDateTo —
+15. lastDateTo —
+16. docTypesTo —
+17. supertypesTo —
+18. weightsRange —
+19. graphOutputFilePath — по умолчанию PATH_TO_JSON_GRAPH
+20. showPicture — показывать ли картинку.
+21. takeHeadersFromLocalStorage — взять ли заголовки из локального хранилища.
+22. sendRequestToUpdatingHeadersInBaseFromSite — посылать ли запрос на обновление заголовков в базе данных с сайта.
+23. whichSupertypeUpdateFromSite — какой супертип обновлять с сайта.
+24. visualizerParameters —  параметры для visualizer, по умолчанию (20, 1, (40, 40)).
 
+
+## get_all_links_from_all_headers
+* Получаем все ссылки из всех заголовков.
+
+#### Объявление
+* `def get_all_links_from_all_headers(
+        sendRequestToUpdatingHeadersInBaseFromSite:Bool,
+        whichSupertypeUpdateFromSite:Bool)`
+
+#### Параметры
+1. sendRequestToUpdatingHeadersInBaseFromSite — посылаем ли запрос на обновление заголовков с сайта.
+2. whichSupertypeUpdateFromSite — обновляем ли супертип с сайта.
 #### Возвращает
-1. JSON объект в формате `{uid:{'date':'date', title:'title', url:'web uri or filename'}}`
+1. jsonLinks — ссылки на решения.
 
+## 
+* 
 
-
-## check_files_for_headers()
-* Поиск документов по заданным заголовкам и замена в JSON объекте 'url':'web url' на 'url':'filename'
 #### Объявление
-* `def check_files_for_headers(headers: JSON, folder: str)`
+* ``
+
 #### Параметры
-1. headers - заголовки файлов
-2. folder - папка, где сохранены файлы
-
-
-## load_files_for_headers()
-* Загрузка файлов с заданными заголовками
-#### Объявление
-* `def load_files_for_headers(headers: JSON, folder: str)`
-#### Параметры
-1. headers - заголовки файлов
-2. folder - папка, где сохранены файлы
-
-
-
-## load_graph()
-* Загрузка сохраненного графа по заданному имени файла
-#### Объявление
-* `def load_graph(file_name: str)`
-#### Параметры
-1. file_name - имя файла, который содержит граф
+1.
 #### Возвращает
-1. Объект graph в формате `[[nodes], [edges: [from, to]]`
-
-
-
-##load_and_visualize()
-* Загрузка графа из файла и визуальное представление его
-#### Объявление
-* `def load_and_visualize(filename: str)`
-#### Параметры
-1. filename - имя файла, который содержит граф, по умолчанию = 'graph.json'
-
-
-
-## get_headers_between_dates()
-* Поиск заголовков в промежутке между заданными датами
-#### Объявление
-* `def get_headers_between_dates(headers: JSON, firstDate: str, lastDate: str)`
-#### Параметры
-1. headers - заголовки файлов
-2. firstDate - начало отсчета времени публикации документа
-3. lastDate - конец отсчета времени публикации документа
-#### Возвращает
-1. Словарь usingHeaders, содержащий данные об удовлетворяющих нам документов
-
-
-
-## process_period()
-* Сбор заголовков решений за определенный временной промежуток и презентация визуального графа пользователю
-#### Объявление
-* `def process_period(firstDate: str, lastDate: str, graphOutFileName: str,
-                   showPicture: Bool, isNeedReloadHeaders: Bool)`
-#### Параметры
-1. firstDate -  начало отсчета времени публикации документа
-2. lastDate - конец отсчета времени публикации документа
-3. graphOutFileName - имя файла, содержащего граф, по умолчанию = 'graph.json'
-4. showPicture - значение, показывать ли граф,  по умолчанию = True
-5. isNeedReloadHeaders - значение, обновлять ли заголовки файлов, по умолчанию = False
-
-## start_process_with()
-* Начало процесса обработки решений с заданной глубиной рекурсии 
-#### Объявление
-* `def start_process_with(uid: str, depth: int, headers=None,
-                       graphOutFileName: str,
-                       isShowPicture: Bool, isNeedReloadHeaders: Bool,
-                       visualizerParameters=(int, int, (int, int)))`
-#### Параметры
-1. uid - заголовок 
-2. depth - глубина рекурсии
-3. headers - заголовки файлов, по умолчанию = None
-4. graphOutFileName - имя файла, содержащего граф, по умолчанию = 'graph.json'
-5. isShowPicture - значение, показывать ли граф по умолчанию = True
-6. isNeedReloadHeaders - значение, обновлять ли заголовки файлов по умолчанию = False
-7. visualizerParameters - размеры графа в формате: `(int, int, (int, int))`, по умолчанию =`(20, 1, (40, 40))`
+1.
