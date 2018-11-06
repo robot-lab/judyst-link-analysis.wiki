@@ -54,6 +54,9 @@ JSON_GRAPH_FILENAME = 'graph.json'`
 19. supertypesTo —
 20. weightsRange —
 21. graphOutputFilePath — по умолчанию PATH_TO_JSON_GRAPH
+`PATH_TO_JSON_GRAPH = os.path.join(RESULTS_FOLDER_NAME,JSON_GRAPH_FILENAME)
+RESULTS_FOLDER_NAME = 'Results' 
+JSON_GRAPH_FILENAME = 'graph.json'`
 22. showPicture — показывать ли граф
 23. takeHeadersFromLocalStorage — брать ли заголовки из локального хранилища
 24. sendRequestToUpdatingHeadersInBaseFromSite — посылать ли запрос на обновление заголовков в базе данных с сайта
@@ -102,6 +105,9 @@ JSON_GRAPH_FILENAME = 'graph.json'`
 17. supertypesTo —
 18. weightsRange —
 19. graphOutputFilePath — по умолчанию PATH_TO_JSON_GRAPH
+`PATH_TO_JSON_GRAPH = os.path.join(RESULTS_FOLDER_NAME,JSON_GRAPH_FILENAME)
+RESULTS_FOLDER_NAME = 'Results' 
+JSON_GRAPH_FILENAME = 'graph.json'`
 20. showPicture — показывать ли картинку.
 21. takeHeadersFromLocalStorage — взять ли заголовки из локального хранилища.
 22. sendRequestToUpdatingHeadersInBaseFromSite — посылать ли запрос на обновление заголовков в базе данных с сайта.
@@ -122,14 +128,3 @@ JSON_GRAPH_FILENAME = 'graph.json'`
 2. whichSupertypeUpdateFromSite — обновляем ли супертип с сайта.
 #### Возвращает
 1. jsonLinks — ссылки на решения.
-
-## 
-* 
-
-#### Объявление
-* ``
-
-#### Параметры
-1.
-#### Возвращает
-1.
