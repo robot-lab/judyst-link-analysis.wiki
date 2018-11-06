@@ -5,7 +5,7 @@
 * `def load_and_visualize(pathTograph: String)`
 
 #### Параметры
-1. pathTograph - путь к графу, по умолчанию 
+1. pathTograph - путь к графу, по умолчанию PATH_TO_JSON_GRAPH
 `PATH_TO_JSON_GRAPH = os.path.join(RESULTS_FOLDER_NAME,JSON_GRAPH_FILENAME)
 RESULTS_FOLDER_NAME = 'Results' 
 JSON_GRAPH_FILENAME = 'graph.json'`
