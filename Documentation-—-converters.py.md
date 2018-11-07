@@ -17,6 +17,22 @@
 
 1. `convertedDataList: Union[Dict[str, classobjects], List[classobjects]]`
 
+## convert_to_json_serializable_format
+
+* Конвертируем в JSON формат.
+
+#### Объявление
+
+* `def convert_to_json_serializable_format(data: Iterable[classobjects])`
+
+#### Параметры
+
+1. data — итерируемый стандартный объект python, например словарь или список с элементами словаря для существующего формата класса. Если `data` — словарь, то ключи должны быть стандартными объектами python с примером класса в котором есть метод `convert_to_dict`.
+
+#### Возвращает
+
+1. `convertedDataList: Union[Dict[str, Dict[str, str]], List[Dict[str, str]]]` — словарь или список с элементами словаря.
+
 ## convert_dict_list_cls_to_json_serializable_format
 
 * Конвертируем словарь класса в JSON объект.
