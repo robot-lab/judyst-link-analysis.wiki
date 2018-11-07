@@ -22,45 +22,45 @@ JSON_GRAPH_FILENAME = 'graph.json'`
         firstDateForNodes=None, lastDateForNodes=None,
         nodesIndegreeRange=None, nodesOutdegreeRange=None,
         nodesSupertypes=None, nodesTypes=None,
-        includeIsolatedNodes=True,
+        includeIsolatedNodes:Bool,
         firstDateFrom=None, lastDateFrom=None, docTypesFrom=None,
         supertypesFrom=None,
         firstDateTo=None, lastDateTo=None, docTypesTo=None,
         supertypesTo=None,
         weightsRange=None,
         graphOutputFilePath=PATH_TO_JSON_GRAPH, showPicture:Bool,
-        takeHeadersFromLocalStorage=False,
-        sendRequestToUpdatingHeadersInBaseFromSite=False,
+        takeHeadersFromLocalStorage:Bool,
+        sendRequestToUpdatingHeadersInBaseFromSite:Bool,
         whichSupertypeUpdateFromSite=None)`
 #### Параметры
-1. firstDateOfDocsForProcessing — 
-2. lastDateOfDocsForProcessing —
-3. supertypesForProcessing —
-4. docTypesForProcessing —
-5. firstDateForNodes —
-6. lastDateForNodes —
-7. nodesIndegreeRange —
-8. nodesOutdegreeRange —
-9. nodesSupertypes — 
-10. nodesTypes —
-11. includeIsolatedNodes —
-12. firstDateFrom —
-13. lastDateFrom —
-14. docTypesFrom —
-15. supertypesFrom —
-16. firstDateTo —
-17. lastDateTo —
-18. docTypesTo —
-19. supertypesTo —
-20. weightsRange —
+1. firstDateOfDocsForProcessing — начальная дата для обработки.
+2. lastDateOfDocsForProcessing — конечная дата для обработки.
+3. supertypesForProcessing — супертипы для обработки.
+4. docTypesForProcessing — типы документов для обработки.
+5. firstDateForNodes — начальная дата для нодов.
+6. lastDateForNodes — конечная дата для нодов.
+7. nodesIndegreeRange — диапозон внутренних нодов.
+8. nodesOutdegreeRange — диапозон внешних нодов.
+9. nodesSupertypes — супертипы нодов.
+10. nodesTypes — типы нодов.
+11. includeIsolatedNodes — включать ли изолированные ноды.
+12. firstDateFrom — отсчет начальной даты.
+13. lastDateFrom — отсчет конечной даты.
+14. docTypesFrom — типы документов.
+15. supertypesFrom — супертипы.
+16. firstDateTo — конец начальной даты.
+17. lastDateTo — конец конечной даты.
+18. docTypesTo — типы документов.
+19. supertypesTo — супертипы.
+20. weightsRange — диапозон весов.
 21. graphOutputFilePath — по умолчанию PATH_TO_JSON_GRAPH
 `PATH_TO_JSON_GRAPH = os.path.join(RESULTS_FOLDER_NAME,JSON_GRAPH_FILENAME)
 RESULTS_FOLDER_NAME = 'Results' 
 JSON_GRAPH_FILENAME = 'graph.json'`
-22. showPicture — показывать ли граф
-23. takeHeadersFromLocalStorage — брать ли заголовки из локального хранилища
-24. sendRequestToUpdatingHeadersInBaseFromSite — посылать ли запрос на обновление заголовков в базе данных с сайта
-25. whichSupertypeUpdateFromSite —
+22. showPicture — показывать ли граф.
+23. takeHeadersFromLocalStorage — брать ли заголовки из локального хранилища.
+24. sendRequestToUpdatingHeadersInBaseFromSite — посылать ли запрос на обновление заголовков в базе данных с сайта.
+25. whichSupertypeUpdateFromSite — какие супертипы обновлять с сайта.
 #### Возвращает
 1. jsonLinks - ссылки на решения и, если надо, рисует граф.
 
@@ -73,37 +73,37 @@ JSON_GRAPH_FILENAME = 'graph.json'`
         firstDateForNodes=None, lastDateForNodes=None,
         nodesIndegreeRange=None, nodesOutdegreeRange=None,
         nodesSupertypes=None, nodesTypes=None,
-        includeIsolatedNodes=True,
+        includeIsolatedNodes:Bool,
         firstDateFrom=None, lastDateFrom=None, docTypesFrom=None,
         supertypesFrom=None,
         firstDateTo=None, lastDateTo=None, docTypesTo=None,
         supertypesTo=None,
         weightsRange=None,
-        graphOutputFilePath=PATH_TO_JSON_GRAPH, showPicture=False,
-        takeHeadersFromLocalStorage=False,
-        sendRequestToUpdatingHeadersInBaseFromSite=False,
+        graphOutputFilePath=PATH_TO_JSON_GRAPH, showPicture:Bool,
+        takeHeadersFromLocalStorage:Bool,
+        sendRequestToUpdatingHeadersInBaseFromSite:Bool,
         whichSupertypeUpdateFromSite=None,
         visualizerParameters=(20, 1, (40, 40)))`
 
 #### Параметры
-1. decisionID — 
-2. depth —
-3. firstDateForNodes —
-4. lastDateForNodes —
-5. nodesIndegreeRange —
-6. nodesOutdegreeRange —
-7. nodesSupertypes —
-8. nodesTypes —
-9. includeIsolatedNodes —
-10. firstDateFrom —
-11. lastDateFrom —
-12. docTypesFrom —
-13. supertypesFrom —
-14. firstDateTo —
-15. lastDateTo —
-16. docTypesTo —
-17. supertypesTo —
-18. weightsRange —
+1. decisionID — номер решения.
+2. depth — глубина рекурсии.
+3. firstDateForNodes — начальная дата для нодов.
+4. lastDateForNodes — конечная дата для нодов.
+5. nodesIndegreeRange — диапозон внутренних нодов.
+6. nodesOutdegreeRange — диапозон внешних нодов.
+7. nodesSupertypes — супертипы нодов.
+8. nodesTypes — типы нодов.
+9. includeIsolatedNodes — включать ли изолированные ноды.
+10. firstDateFrom — отсчет начальной даты.
+11. lastDateFrom — отсчет конечной даты.
+12. docTypesFrom — типы документов.
+13. supertypesFrom — супертипы.
+14. firstDateTo — конец начальной даты.
+15. lastDateTo — конец конечной даты.
+16. docTypesTo — типы документов.
+17. supertypesTo — супертипы.
+18. weightsRange — диапозон весов.
 19. graphOutputFilePath — по умолчанию PATH_TO_JSON_GRAPH
 `PATH_TO_JSON_GRAPH = os.path.join(RESULTS_FOLDER_NAME,JSON_GRAPH_FILENAME)
 RESULTS_FOLDER_NAME = 'Results' 
