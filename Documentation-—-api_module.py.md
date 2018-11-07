@@ -16,22 +16,22 @@ JSON_GRAPH_FILENAME = 'graph.json'`
 
 #### Объявление
 * `def process_period(
-        firstDateOfDocsForProcessing:date, lastDateOfDocsForProcessing:date,
-        supertypesForProcessing=None,
-        docTypesForProcessing=None,
-        firstDateForNodes:date, lastDateForNodes:date,
-        nodesIndegreeRange:int, nodesOutdegreeRange:int,
-        nodesSupertypes=None, nodesTypes=None,
+        firstDateOfDocsForProcessing:date or str, lastDateOfDocsForProcessing:date or str,
+        supertypesForProcessing: set(str),
+        docTypesForProcessing:set(str),
+        firstDateForNodes:date or str, lastDateForNodes:date or str,
+        nodesIndegreeRange:tuple(int,int), nodesOutdegreeRange:tuple(int,int),
+        nodesSupertypes:set(str), nodesTypes:set(str),
         includeIsolatedNodes:Bool,
-        firstDateFrom:date, lastDateFrom:date, docTypesFrom:date,
-        supertypesFrom=None,
-        firstDateTo:date, lastDateTo:date, docTypesTo=None,
-        supertypesTo=None,
+        firstDateFrom:date or str, lastDateFrom:date or str, docTypesFrom:date or str,
+        supertypesFrom:set(str),
+        firstDateTo:date, lastDateTo:date, docTypesTo:set(str),
+        supertypesTo:set(str),
         weightsRange:int,
-        graphOutputFilePath:String, showPicture:Bool,
+        graphOutputFilePath:str, showPicture:Bool,
         takeHeadersFromLocalStorage:Bool,
         sendRequestToUpdatingHeadersInBaseFromSite:Bool,
-        whichSupertypeUpdateFromSite=None)`
+        whichSupertypeUpdateFromSite:set(str))`
 #### Параметры
 1. firstDateOfDocsForProcessing — начальная дата для обработки.
 2. lastDateOfDocsForProcessing — конечная дата для обработки.
@@ -69,20 +69,20 @@ JSON_GRAPH_FILENAME = 'graph.json'`
 
 #### Объявление
 * `def start_process_with(
-        decisionID:String, depth:int,
-        firstDateForNodes:date, lastDateForNodes:date,
-        nodesIndegreeRange:int, nodesOutdegreeRange:int,
-        nodesSupertypes=None, nodesTypes=None,
+        decisionID:str, depth:int,
+        firstDateForNodes:date or str, lastDateForNodes:date or str,
+        nodesIndegreeRange:tuple(int,int), nodesOutdegreeRange:tuple(int,int),
+        nodesSupertypes:set(str), nodesTypes:set(str),
         includeIsolatedNodes:Bool,
-        firstDateFrom:date, lastDateFrom:date, docTypesFrom=None,
-        supertypesFrom=None,
-        firstDateTo:date, lastDateTo:date, docTypesTo=None,
-        supertypesTo=None,
-        weightsRange:int,
-        graphOutputFilePath:String, showPicture:Bool,
+        firstDateFrom:date or str, lastDateFrom:date or str, docTypesFrom:set(str),
+        supertypesFrom:set(str),
+        firstDateTo:date or str, lastDateTo:date or str, docTypesTo:set(str),
+        supertypesTo:set(str),
+        weightsRange:tuple(int,int),
+        graphOutputFilePath:str, showPicture:Bool,
         takeHeadersFromLocalStorage:Bool,
         sendRequestToUpdatingHeadersInBaseFromSite:Bool,
-        whichSupertypeUpdateFromSite=None,
+        whichSupertypeUpdateFromSite:set(str),
         visualizerParameters:(int, int, (int, int)))`
 
 #### Параметры
