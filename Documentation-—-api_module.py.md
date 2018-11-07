@@ -16,19 +16,19 @@ JSON_GRAPH_FILENAME = 'graph.json'`
 
 #### Объявление
 * `def process_period(
-        firstDateOfDocsForProcessing=None, lastDateOfDocsForProcessing=None,
+        firstDateOfDocsForProcessing:date, lastDateOfDocsForProcessing:date,
         supertypesForProcessing=None,
         docTypesForProcessing=None,
-        firstDateForNodes=None, lastDateForNodes=None,
-        nodesIndegreeRange=None, nodesOutdegreeRange=None,
+        firstDateForNodes:date, lastDateForNodes:date,
+        nodesIndegreeRange:int, nodesOutdegreeRange:int,
         nodesSupertypes=None, nodesTypes=None,
         includeIsolatedNodes:Bool,
-        firstDateFrom=None, lastDateFrom=None, docTypesFrom=None,
+        firstDateFrom:date, lastDateFrom:date, docTypesFrom:date,
         supertypesFrom=None,
-        firstDateTo=None, lastDateTo=None, docTypesTo=None,
+        firstDateTo:date, lastDateTo:date, docTypesTo=None,
         supertypesTo=None,
-        weightsRange=None,
-        graphOutputFilePath=PATH_TO_JSON_GRAPH, showPicture:Bool,
+        weightsRange:int,
+        graphOutputFilePath:String, showPicture:Bool,
         takeHeadersFromLocalStorage:Bool,
         sendRequestToUpdatingHeadersInBaseFromSite:Bool,
         whichSupertypeUpdateFromSite=None)`
@@ -69,21 +69,21 @@ JSON_GRAPH_FILENAME = 'graph.json'`
 
 #### Объявление
 * `def start_process_with(
-        decisionID, depth,
-        firstDateForNodes=None, lastDateForNodes=None,
-        nodesIndegreeRange=None, nodesOutdegreeRange=None,
+        decisionID:String, depth:int,
+        firstDateForNodes:date, lastDateForNodes:date,
+        nodesIndegreeRange:int, nodesOutdegreeRange:int,
         nodesSupertypes=None, nodesTypes=None,
         includeIsolatedNodes:Bool,
-        firstDateFrom=None, lastDateFrom=None, docTypesFrom=None,
+        firstDateFrom:date, lastDateFrom:date, docTypesFrom=None,
         supertypesFrom=None,
-        firstDateTo=None, lastDateTo=None, docTypesTo=None,
+        firstDateTo:date, lastDateTo:date, docTypesTo=None,
         supertypesTo=None,
-        weightsRange=None,
-        graphOutputFilePath=PATH_TO_JSON_GRAPH, showPicture:Bool,
+        weightsRange:int,
+        graphOutputFilePath:String, showPicture:Bool,
         takeHeadersFromLocalStorage:Bool,
         sendRequestToUpdatingHeadersInBaseFromSite:Bool,
         whichSupertypeUpdateFromSite=None,
-        visualizerParameters=(20, 1, (40, 40)))`
+        visualizerParameters:(int, int, (int, int)))`
 
 #### Параметры
 1. decisionID — номер решения.
