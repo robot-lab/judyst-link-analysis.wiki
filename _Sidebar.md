@@ -3,6 +3,7 @@
 - [Home](https://github.com/robot-lab/judyst-link-analysis/wiki/Home)
 - Documentation
   - [api_module.py](https://github.com/robot-lab/judyst-link-analysis/wiki/Documentation-—-api_module.py)
+  - [converters.py](https://github.com/robot-lab/judyst-link-analysis/wiki/Documentation-—-converters.py)
   - [link_handler.py](https://github.com/robot-lab/judyst-link-analysis/wiki/Documentation-—-link_handler.py)
   - [models.py](https://github.com/robot-lab/judyst-link-analysis/wiki/Documentation-—-models.py)
   - [visualizer.py](https://github.com/robot-lab/judyst-link-analysis/wiki/Documentation-—-visualizer.py)
