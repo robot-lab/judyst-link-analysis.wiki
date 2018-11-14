@@ -324,4 +324,95 @@
 
 ## class LinkGraph
 
-*
+* Класс, описывающий граф ссылок.
+
+## add_node
+
+* Добавляем нод для графа.
+
+#### Объявление
+
+* `def add_node(self, node: Header)`
+
+#### Параметры
+
+1. self — представление класса;
+2. node — представление класса Header.
+
+## add_edge
+
+* Добавляем ребро для графа.
+
+#### Объявление
+
+* `def add_edge(self, edge: CleanLink)`
+
+#### Параметры
+
+1. self — представление класса;
+2. edge — представление класса CleanLink.
+
+## get_all_nodes_degrees
+
+* Получаем степени для всех нодов.
+
+#### Объявление
+
+* `def get_all_nodes_degrees(self)`
+
+#### Параметры
+
+1. self — представление класса.
+
+#### Возвращает
+
+1. Tuple[Dict[Header, int], Dict[Header, int]] — степени нодов графа (indegree, outdegree).
+
+## get_subgraph
+
+* Получаем некоторый подграф данного графа.
+
+#### Объявление
+
+* `def get_subgraph(self, nodesFilter: Optional[GraphNodesFilter],
+                     edgesFilter: Optional[GraphEdgesFilter],
+                     includeIsolatedNodes: bool)`
+
+#### Параметры
+
+1. self — представление класса.
+2. nodesFilter — представление класса GraphNodesFilter, по умолчанию = None;
+3. edgesFilter — представление класса GraphEdgesFilter, по умолчанию = None;
+4. includeIsolatedNodes — включать ли изолированные ноды, по умолчанию = True.
+
+## get_nodes_as_IDs_list
+
+* Получаем ноды в виде списка.
+
+#### Объявление
+
+* `def get_nodes_as_IDs_list(self)`
+
+#### Параметры
+
+1. self — представление класса.
+
+#### Возвращает
+
+1. List[str] — ноды в виде списка.
+
+## get_edges_as_list_of_tuples
+
+* Получаем ноды в виде списка кортежей.
+
+#### Объявление
+
+* `def get_edges_as_list_of_tuples(self)`
+
+#### Параметры
+
+1. self — представление класса.
+
+#### Возвращает
+
+1. List[Tuple[str, str, int]] — ноды в виде списка кортежей.
