@@ -1,6 +1,6 @@
 ## class DocumentHeader
 
-* Базовый класс для подклассов `Header` и `DuplicateHeader`.
+* Базовый класс для подкласса `Header`.
 
 * Экземпляр хранит данные о документе, например, решение суда.
 
@@ -19,7 +19,7 @@
 
 #### Возвращает
 
-`Header.convert_from_dict(key, oldFormatHeader)` Экземпляр одного из подклассов (Header или DuplicateHeader)
+`Header.convert_from_dict(key, oldFormatHeader)` Экземпляр Header.
 
 ***
 
@@ -65,35 +65,144 @@
 
 ## class Link
 
-*
+* Класс связей.
+
+## __init__
+
+* Инициализация класса связей.
+
+#### Объявление
+
+* `def __init__(self, headerFrom: Header)`
+
+#### Параметры
+
+1. self —  представление класса;
+2. headerFrom — наследник класса Header.
 
 ***
 
 ## class Positions
 
-*
+* Класс, описывающий различные позиции элементов в тексте.
+
+## __init__
+
+* Инициализация класса связей.
+
+#### Объявление
+
+* `def __init__(self, contextStartPos: int, contextEndPos: int,
+                 linkStartPos: int, linkEndPos: int)`
+
+#### Параметры
+
+1. self — представление класса;
+2. contextStartPos — стартовая позиция контекста;
+3. contextEndPos — конечная позиция контекста;
+4. linkStartPos — стартовая позиция ссылки;
+5. linkEndPos — конечная позиция ссылки.
 
 ***
 
 ## class RoughLink(Link)
 
-*
+* Класс, описывающий грубые ссылки.
+
+## __init__
+
+* Инициализация класса грубых ссылок.
+
+#### Объявление
+
+* `def __init__(self, headerFrom: Header, body: str, positions: Positions)`
+
+#### Параметры
+
+1. self — представление класса;
+2. headerFrom — наследник класса Header;
+3. body — тело грубой ссылки.
+4. positions — наследник класса Ppsitions.
 
 ***
 
 ## class CleanLink(Link)
 
-* 
+* Класс, описывающий чистовые ссылки.
+
+## __init__
+
+* Инициализация класса чистовых ссылок.
+
+#### Объявление
+
+* `def __init__(self, headerFrom: Header, headerTo: Header, citationsNumber: int, positionsList: Union[Positions, List[Positions]])`
+
+#### Параметры
+
+1. self — представление класса;
+2. headerFrom — наследник класса Header;
+3. headerTo — наследник класса Header, куда передаем сам заголовок.
+4. citationsNumber — количество цитат.
+5. positionsList — список позиций ссылок.
+
+## append
+
+* Добавляем позицию чистой ссылки в positions_list.
+
+#### Объявление
+
+* `def append(self, positionAndContext: Positions)`
+
+#### Параметры
+
+1. self — представление класса;
+2. positionAndContext — наследник класса Positions.
+
+## convert_to_dict
+
+* Конвертируем список с позициями в словарь.
+
+#### Объявление
+
+* `def convert_to_dict(self)`
+
+#### Параметры
+
+1. self - представление класса.
+
+#### Возвращает
+
+1. Dict[str, str] — словарь с чистыми ссылками.
 
 ***
 
-## class HeadersFilter()
+## class HeadersFilter
 
-*
+* Класс, описывающий фильтрацию заголовков.
+
+## __init__
+
+* Инициализация класса чистовых ссылок.
+
+#### Объявление
+
+* `def __init__(self, supertypes: Optional[Iterable[str]],
+                 docTypes: Optional[Iterable[str]],
+                 firstDate: Optional[datetime.date],
+                 lastDate: Optional[datetime.date])`
+
+#### Параметры
+
+1. self — представление класса;
+2. supertypes — супертип;
+3. docTypes — тип документа;
+4. firstDate — начальная дата для фильтра;
+5. lastDate — конечная дата для фильтра.
 
 ## check_header(self, header)
 
-* Проверяет заголовок на соответствие типу данных
+* Проверяет заголовок на соответствие типу данных.
 
 #### Объявление
 
@@ -101,8 +210,8 @@
 
 #### Параметры
 
-1. self - представление класса.
-2. header - тип данных заголовка
+1. self - представление класса;
+2. header - тип данных заголовка.
 
 #### Возвращает
 
@@ -129,13 +238,87 @@
 
 ## class GraphNodesFilter(HeadersFilter)
 
-*
+* Класс, описывающий фильтрацию нодов графа.
+
+## __init__
+
+* Инициализация класса фильтра нодов графа.
+
+#### Объявление
+
+* `def __init__(self, supertypes: Optional[Iterable[str]],
+                 docTypes: Optional[Iterable[str]],
+                 firstDate: Optional[datetime.date],
+                 lastDate: Optional[datetime.date],
+                 indegreeRange: Union[Tuple[int], List[int], None],
+                 outdegreeRange: Union[Tuple[int], List[int], None])`
+
+#### Параметры
+
+1. self — представление класса;
+2. supertypes — супертип;
+3. docTypes — тип документа;
+4. firstDate — начальная дата для фильтра;
+5. lastDate — конечная дата для фильтра;
+6. indegreeRange — внутренний диапазон фильтра;
+7. outdegreeRange — внешний диапозон фильтра.
 
 ***
 
-## class GraphEdgesFilter()
+## class GraphEdgesFilter
 
-*
+* Класс, описывающий фильтрацию ребер графа.
+
+## __init__
+
+* Инициализация класса фильтра ребер графа.
+
+#### Объявление
+
+* `def __init__(self, headersFilterFrom: Header,
+                 headersFilterTo: Header,
+                 weightsRange: Union[Tuple[int], List[int], None])`
+
+#### Параметры
+
+1. self — представление класса;
+2. headersFilterFrom — класс Header, от которого получаем заголовок, по умолчанию None;
+3. headersFilterTo — класс Header, которому передаем заголовок, по умолчанию None;
+4. weightsRange — диапазон весов, по умолчанию None.
+
+## check_edge
+
+* Проверка ребра на соответствие.
+
+#### Объявление
+
+* `def check_edge (self, edge: CleanLink) `
+
+#### Параметры
+
+1. self — представление класса;
+2. edge — представление класса CleanLink.
+
+#### Возвращает
+
+1. True, если ребро действительно существует, иначе False.
+
+## get_filtered_edges
+
+* Получаем отфильтрованные ребра.
+
+#### Объявление
+
+* `def get_filtered_edges (self, edges: CleanLink) `
+
+#### Параметры
+
+1. self — представление класса;
+2. edges — представление класса CleanLink.
+
+#### Возвращает
+
+1. Set[CleanLink] — представление класса CleanLink.
 
 ***
 
