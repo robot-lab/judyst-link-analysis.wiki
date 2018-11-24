@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/robot-lab/judyst-link-analysis/wiki/Home)
 - Documentation
+  - [_CodeParsers.py](https://github.com/robot-lab/judyst-link-analysis/wiki/Documentation-—-_CodeParsers.py)
   - [_KsrfParser.py](https://github.com/robot-lab/judyst-link-analysis/wiki/Documentation-—-_KsrfParser.py)
   - [api_module.py](https://github.com/robot-lab/judyst-link-analysis/wiki/Documentation-—-api_module.py)
   - [converters.py](https://github.com/robot-lab/judyst-link-analysis/wiki/Documentation-—-converters.py)
