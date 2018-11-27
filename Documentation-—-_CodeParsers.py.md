@@ -63,7 +63,7 @@
             collectedLinks: Dict[Header, List[RoughLink]],
             courtSiteContent: Dict[str, Header],
             courtPrefix: str,
-            headersForCheckingLinks)`
+            headersForCheckingLinks: dict[datetime.date,dict[str,str]])`
 
 #### Параметры
 
@@ -71,7 +71,7 @@
 2. collected_links — словарь со списком представления класса `RoughLink` как элемент и представление класса `Header` как ключ;
 3. courtSiteContent — словарь с представлением класса `Header` как элемент и строкой uid как ключ;
 4. courtPrefix — префикс суда;
-5. headersForCheckingLinks — заголовки для проверяемых ссылок.
+5. headersForCheckingLinks — словарь заголовков для проверяемых ссылок.
 
 #### Возвращает
 
@@ -86,7 +86,7 @@
 * `def parse(
            cls, header: Header, sentenceMatchObjects: list,
            headersBase: Dict[str, Header],
-           supertype: str, headersForCheckingLinks)`
+           supertype: str, headersForCheckingLinks: dict[datetime.date,dict[str,str]])`
 
 #### Параметры
 
@@ -95,7 +95,7 @@
 3. sentenceMatchObjects — объекты сопоставления предложений;
 4. headersBase — словарь с представлением класса `Header` как элемент и строкой uid как ключ;
 5. supertype — супертип;
-6. headersForCheckingLinks — заголовки для проверяемых ссылок.
+6. headersForCheckingLinks — словарь заголовков для проверяемых ссылок.
 
 #### Возвращает
 
