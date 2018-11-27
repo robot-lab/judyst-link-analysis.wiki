@@ -73,7 +73,7 @@
             cls, header: Header, sentenceMatchObjects: list,
             headersBase: Dict[str, Header],
             supertype: str
-            headersForCheckingLinks) -> Dict[Header, CleanLink]`
+            headersForCheckingLinks: dict[datetime.date,dict[str,str]]) -> Dict[Header, CleanLink]`
 
 #### Параметры
 
@@ -81,7 +81,7 @@
 2. sentenceMatchObjects — объекты сопоставления предложений;
 3. headersBase — база заголовков;
 4. supertype — супертип;
-5. headersForCheckingLinks — заголовки для проверяемых ссылок.
+5. headersForCheckingLinks — словарь заголовков для проверяемых ссылок.
 
 #### Возвращает
 
