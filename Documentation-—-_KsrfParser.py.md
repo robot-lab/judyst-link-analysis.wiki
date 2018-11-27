@@ -77,10 +77,11 @@
 
 #### Параметры
 
-1. header — представление класса `models.Header`.
-2. sentenceMatchObjects — объекты сопоставления предложений.
-3. headersBase — база заголовков.
-4. supertype — супертип.
+1. header — представление класса `models.Header`;
+2. sentenceMatchObjects — объекты сопоставления предложений;
+3. headersBase — база заголовков;
+4. supertype — супертип;
+5. headersForCheckingLinks — заголовки для проверяемых ссылок.
 
 #### Возвращает
 
