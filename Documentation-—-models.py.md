@@ -292,7 +292,7 @@
 
 #### Объявление
 
-* `def check_edge (self, edge: CleanLink) `
+* `def check_edge (self, edge: CleanLink)`
 
 #### Параметры
 
